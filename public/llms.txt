@@ -1,0 +1,56 @@
+# Big Player
+
+> Big Player: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://bigplayer.website/
+- **Marca / Serviço:** Big Player
+- **Título principal:** Big Player — IPTV Premium sem travar com 30.000+ canais em 4K
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **Big Player Mensal:** R$35
+- **Big Player Trimestral:** R$90
+- **Big Player Semestral:** R$170
+- **Big Player Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://bigplayer.website/)
+- [planos](https://bigplayer.website/planos)
+- [beneficios](https://bigplayer.website/beneficios)
+- [como funciona](https://bigplayer.website/como-funciona)
+- [teste](https://bigplayer.website/teste)
+- [faq](https://bigplayer.website/faq)
+- [blog](https://bigplayer.website/blog)
+- [contato](https://bigplayer.website/contato)
+- [politica de privacidade](https://bigplayer.website/politica-de-privacidade)
+- [termos de uso](https://bigplayer.website/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o Lotus IPTV e como funciona?** Lotus IPTV é uma assinatura de IPTV premium que transmite mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD direto pela internet. O acesso chega por WhatsApp: você instala o aplicativo no seu aparelho, importa a lista enviada e assiste em minutos.
+- **O Lotus IPTV trava ou tem buffering?** Não. A transmissão roda em servidores H265 de alta performance com CDN dedicada no Brasil, o que mantém a imagem fluida mesmo nos horários de maior audiência, como clássicos de futebol.
+- **Em quais aparelhos o Lotus IPTV funciona?** Compatível com Smart TV (Samsung, LG, Roku e Android TV), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG. Aceita listas M3U e os protocolos HLS, MPEGTS e RTMP.
+- **Posso testar o Lotus IPTV antes de assinar?** Pode. O teste grátis libera o catálogo completo para você validar estabilidade, qualidade 4K e variedade de canais antes de fechar qualquer plano — basta pedir pelo WhatsApp.
+- **Como faço para pagar e ativar meu plano?** Todo o processo acontece no WhatsApp: você escolhe o plano, paga por Pix, cartão ou boleto através do link oficial e recebe o acesso ativado em poucos minutos, junto com o passo a passo de instalação.
+- **O Lotus IPTV oferece suporte após a compra?** Sim. Atendimento humano todos os dias pelo WhatsApp, cobrindo instalação do player, configuração da lista, ajustes de qualidade e dúvidas sobre a renovação do seu acesso.
+
+## Guias e Artigos do Blog
+- [O Que é o Big Player? Guia Completo do Reprodutor IPTV em 2026](https://bigplayer.website/blog/o-que-e-big-player-iptv)
+- [Como Configurar o Big Player na Smart TV: Guia Prático para Samsung, LG e Android](https://bigplayer.website/blog/como-configurar-big-player-smart-tv)
+- [Melhores Players de IPTV em 2026: Por Que o Big Player é a Melhor Escolha](https://bigplayer.website/blog/melhores-players-iptv-2026)
+- [Como Instalar o Big Player no Fire TV Stick e TV Box Android](https://bigplayer.website/blog/big-player-no-fire-stick-tv-box)
+- [IPTV Travando no Player? 7 Soluções Práticas para Assistir Sem Lentidão](https://bigplayer.website/blog/iptv-travando-como-resolver-no-big-player)
+- [M3U vs Xtream Codes no Big Player: Qual Formato Escolher e Como Usar](https://bigplayer.website/blog/m3u-vs-xtream-codes-no-big-player)
+- [requisitos internet iptv 4k big player](https://bigplayer.website/blog/requisitos-internet-iptv-4k-big-player)
+- [assistir futebol ao vivo big player](https://bigplayer.website/blog/assistir-futebol-ao-vivo-big-player)
+- [big player no celular android iphone](https://bigplayer.website/blog/big-player-no-celular-android-iphone)
+- [iptv vs servicos streaming tradicionais](https://bigplayer.website/blog/iptv-vs-servicos-streaming-tradicionais)
+- [como fazer teste gratis big player](https://bigplayer.website/blog/como-fazer-teste-gratis-big-player)
+
+## Contexto Completo
+- [Versão estendida](https://bigplayer.website/llms-full.txt)
