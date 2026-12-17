@@ -30,6 +30,7 @@ const sizes = {
 };
 
 export function WhatsAppButton({
+  href,
   keyword = "Big Player",
   label,
   variant = "primary",
