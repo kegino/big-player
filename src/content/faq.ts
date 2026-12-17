@@ -5,47 +5,41 @@ export interface FaqItem {
 
 export const HOME_FAQ: FaqItem[] = [
   {
-    q: "O que é o Lotus IPTV e como funciona?",
-    a: "Lotus IPTV é uma assinatura de IPTV premium que transmite mais de 30.000 canais ao vivo, filmes e séries em 4K, Full HD e HD direto pela internet. O acesso chega por WhatsApp: você instala o aplicativo no seu aparelho, importa a lista enviada e assiste em minutos.",
+    "q": "Para quem o Big Player é mais indicado?",
+    "a": "O Big Player é ideal para Smart TVs de tela grande (4K/HDR), Android TV e TV Box de sala, entregando imagem nítida em H265 e navegação confortável pelo controle remoto."
   },
   {
-    q: "O Lotus IPTV trava ou tem buffering?",
-    a: "Não. A transmissão roda em servidores H265 de alta performance com CDN dedicada no Brasil, o que mantém a imagem fluida mesmo nos horários de maior audiência, como clássicos de futebol.",
+    "q": "Posso testar o Big Player antes de pagar?",
+    "a": "Sim. Oferecemos teste gratuito de 4 horas pelo WhatsApp, sem necessidade de cartão, para você comprovar a qualidade 4K na sua própria TV."
   },
   {
-    q: "Em quais aparelhos o Lotus IPTV funciona?",
-    a: "Compatível com Smart TV (Samsung, LG, Roku e Android TV), TV Box, Fire Stick, celulares Android e iPhone, computadores e receptores MAG. Aceita listas M3U e os protocolos HLS, MPEGTS e RTMP.",
+    "q": "Quais formatos e protocolos o Big Player aceita?",
+    "a": "Suporta listas M3U, API Xtream, portal MAG, HLS, MPEGTS e RTMP, além de áudio multi-idioma e legendas em filmes e séries."
   },
   {
-    q: "Posso testar o Lotus IPTV antes de assinar?",
-    a: "Pode. O teste grátis libera o catálogo completo para você validar estabilidade, qualidade 4K e variedade de canais antes de fechar qualquer plano — basta pedir pelo WhatsApp.",
+    "q": "O Big Player trava em transmissões 4K?",
+    "a": "Quando utilizado com conexão recomendada (30 Mbps+ em cabo ou Wi-Fi 5 GHz), os servidores H265 mantêm a reprodução estável sem quedas."
   },
   {
-    q: "Como faço para pagar e ativar meu plano?",
-    a: "Todo o processo acontece no WhatsApp: você escolhe o plano, paga por Pix, cartão ou boleto através do link oficial e recebe o acesso ativado em poucos minutos, junto com o passo a passo de instalação.",
+    "q": "Quanto tempo leva para ativar após o pagamento?",
+    "a": "A liberação costuma acontecer em poucos minutos após a confirmação, com envio imediato dos dados de acesso e tutorial pelo WhatsApp."
   },
   {
-    q: "O Lotus IPTV oferece suporte após a compra?",
-    a: "Sim. Atendimento humano todos os dias pelo WhatsApp, cobrindo instalação do player, configuração da lista, ajustes de qualidade e dúvidas sobre a renovação do seu acesso.",
-  },
+    "q": "Tem suporte para Smart TV Samsung e LG no Big Player?",
+    "a": "Sim. Indicamos o melhor aplicativo compatível para Tizen (Samsung) e webOS (LG) e ajudamos na ativação passo a passo."
+  }
 ];
 
 export const FULL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
+  ...[
   {
-    q: "Quantos dispositivos posso usar ao mesmo tempo?",
-    a: "Cada plano Lotus IPTV acompanha uma conexão simultânea. Caso precise de mais telas, é possível adicionar pontos extras pelo mesmo WhatsApp do atendimento.",
+    "q": "Como funciona o uso em mais de uma TV com Big Player?",
+    "a": "Os planos promocionais já contemplam 2 telas simultâneas ativas ao mesmo tempo."
   },
   {
-    q: "Preciso de internet rápida para usar Lotus IPTV?",
-    a: "O mínimo recomendado é 15 Mbps para conteúdo em HD e 30 Mbps para 4K. Conexão via cabo Ethernet oferece a experiência mais estável, mas o Wi-Fi 5 GHz também funciona bem.",
-  },
-  {
-    q: "O Lotus IPTV é legal?",
-    a: "O Lotus IPTV é um serviço de distribuição de listas de acesso, e cabe ao cliente utilizar o conteúdo de acordo com a legislação vigente no país.",
-  },
-  {
-    q: "Como renovar meu plano Lotus IPTV?",
-    a: "Chame no WhatsApp alguns dias antes do vencimento. A renovação é imediata e mantém todas as suas configurações, favoritos e organização de canais.",
-  },
+    "q": "Há controle parental para conteúdo adulto (+18)?",
+    "a": "Sim, a categoria +18 pode ser protegida por PIN ou ocultada diretamente nas configurações do player."
+  }
+]
 ];
