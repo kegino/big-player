@@ -12,7 +12,7 @@ export function SiteFooter() {
             <span>Big Player</span>
           </div>
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
-            Big Player entrega mais de 30.000 canais, filmes e séries em 4K, futebol ao vivo sem travar e suporte humano todos os dias pelo WhatsApp.
+            Big Player é o reprodutor para listas M3U e Xtream Codes, com EPG, favoritos e reprodução 4K estável em TV Box, Fire TV e Smart TV.
           </p>
           <div className="mt-6">
             <WhatsAppButton keyword="Big Player" label="Falar no WhatsApp" size="sm" />

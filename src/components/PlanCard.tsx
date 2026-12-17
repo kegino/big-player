@@ -14,17 +14,17 @@ export interface Plan {
 }
 
 export const PLAN_FEATURES = [
-  "30.000+ Canais ao vivo",
-  "Filmes e Séries atualizados",
-  "Qualidade 4K, Full HD, HD, SD",
-  "2 telas simultâneas",
-  "Futebol e Esportes ao vivo",
-  "Desenhos e Kids",
-  "Categoria Adulto (+18)",
-  "Conteúdos Legendados e Dublados",
-  "Servidores H265 sem travamentos",
-  "Compatível M3U, MAG, HLS, MPEGTS, RTMP",
-  "Suporte humano no WhatsApp",
+  "Grade com 30.000+ canais",
+  "VOD: filmes e séries atualizados",
+  "Reprodução 4K / Full HD / HD",
+  "2 conexões simultâneas",
+  "Esportes e pay-per-view ao vivo",
+  "Categoria kids e desenhos",
+  "PIN para conteúdo adulto",
+  "Áudio duplo e legendas",
+  "H265 com aceleração de hardware",
+  "M3U, Xtream Codes, MAG e HLS",
+  "Suporte técnico no WhatsApp",
 ];
 
 export const PLANS: Plan[] = [

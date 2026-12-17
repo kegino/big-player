@@ -11,23 +11,23 @@ import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { POSTS } from "@/content/posts";
 import heroBg from "@/assets/hero-bg.webp";
 
-const TITLE = "Big Player — IPTV Premium sem travar com 30.000+ canais em 4K";
+const TITLE = "Big Player — Reprodutor IPTV M3U e Xtream Codes em 4K";
 const DESCRIPTION =
-  "Big Player: IPTV premium com 30.000+ canais, filmes, séries, futebol e esportes em 4K. Sem travamentos, ativação em minutos e suporte humano. Teste grátis pelo WhatsApp.";
+  "Reprodutor robusto para listas M3U e login Xtream Codes: EPG, favoritos, áudio duplo e reprodução 4K H265 em 2 telas a partir de R$35. Teste grátis de 4 horas.";
 
 const BENEFITS = [
-  { icon: Zap, title: "Sem travamentos", desc: "Rede H265 com CDN dedicada mantém o sinal estável até nos jogos de maior audiência." },
-  { icon: Tv, title: "30.000+ canais", desc: "Grade nacional e internacional atualizada todo dia, disponível em 4K, Full HD e HD." },
-  { icon: Film, title: "Filmes e séries", desc: "Centenas de títulos em lançamento, dublado e legendado, renovados semanalmente." },
-  { icon: Trophy, title: "Futebol e esportes", desc: "Brasileirão, Champions, UFC, F1 e todos os pay-per-view incluídos na assinatura." },
-  { icon: ShieldCheck, title: "Ativação segura", desc: "Pix, cartão ou boleto via gateway protegido — acesso liberado em minutos." },
-  { icon: Headphones, title: "Suporte humano", desc: "Time real no WhatsApp todos os dias para instalar, configurar e renovar." },
+  { icon: Zap, title: "Zapping sem espera", desc: "Troca de canal ágil e abertura rápida da lista, mesmo com a grade grande carregada." },
+  { icon: Tv, title: "M3U e Xtream Codes", desc: "Entre com URL M3U ou usuário, senha e servidor Xtream; o player monta as categorias sozinho." },
+  { icon: Film, title: "VOD organizado", desc: "Filmes e séries com capas, sinopses, favoritos e continuar assistindo de onde parou." },
+  { icon: Trophy, title: "EPG e esportes ao vivo", desc: "Guia de programação para não perder Brasileirão, Champions, UFC e F1 em Full HD e 4K." },
+  { icon: ShieldCheck, title: "Codec H265 eficiente", desc: "Decodificação por hardware alivia TV Box e Fire TV Stick, mantendo 60 fps nos canais compatíveis." },
+  { icon: Headphones, title: "Suporte de configuração", desc: "EPG não carregou ou o login falhou? O WhatsApp ajuda a ajustar o player passo a passo." },
 ];
 
 const STEPS = [
-  { n: "01", title: "Escolha seu plano", desc: "Decida entre os planos mensal, trimestral, semestral ou anual do Big Player." },
-  { n: "02", title: "Confirme no WhatsApp", desc: "Envie o comprovante pelo atendimento e receba a ativação quase imediata." },
-  { n: "03", title: "Instale e aproveite", desc: "Adicione a lista no player do seu aparelho e comece a assistir em 4K." },
+  { n: "01", title: "Escolha o período", desc: "Mensal R$35, trimestral R$100, semestral R$170 ou anual R$300, sempre com 2 telas." },
+  { n: "02", title: "Receba os dados de acesso", desc: "Após a confirmação, enviamos servidor, usuário e senha para login Xtream ou lista M3U." },
+  { n: "03", title: "Carregue e reproduza", desc: "Cole os dados no aplicativo, aguarde o EPG sincronizar e abra qualquer canal em 4K." },
 ];
 
 export const Route = createFileRoute("/")({
@@ -112,9 +112,9 @@ function Index() {
       <section className="py-20 sm:py-28">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Por que Big Player"
-            title={<>A experiência IPTV que <span className="gradient-text">você merece</span></>}
-            description="Infraestrutura própria, catálogo completo e atendimento de verdade. Teste antes de acreditar."
+            eyebrow="Por que o Big Player"
+            title={<>Um player feito para <span className="gradient-text">lista grande</span></>}
+            description="Compatibilidade ampla, guia eletrônico e reprodução estável para quem quer controle total da grade."
           />
           <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {BENEFITS.map(({ icon: Icon, title, desc }) => (
@@ -134,9 +134,9 @@ function Index() {
       <section id="planos" className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Planos Big Player"
-            title="Planos honestos, sem letras miúdas"
-            description="O mesmo catálogo premium em todos os planos — a diferença é só a duração e quanto você economiza."
+            eyebrow="Assinatura com 2 telas"
+            title="Mesmo player, você escolhe o período"
+            description="Todos os planos liberam M3U e Xtream Codes com o catálogo completo; o anual sai mais barato por mês."
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {PLANS.map((p) => <PlanCard key={p.id} plan={p} />)}
@@ -153,8 +153,8 @@ function Index() {
       <section className="py-20 sm:py-28 border-t border-white/5">
         <div className="container-page">
           <SectionHeading
-            eyebrow="Como funciona"
-            title="Ativação em 3 passos simples"
+            eyebrow="Instalação"
+            title="Configuração em três etapas"
           />
           <div className="mt-14 grid gap-6 md:grid-cols-3">
             {STEPS.map((s) => (
@@ -176,10 +176,10 @@ function Index() {
             <div className="relative">
               <Sparkles className="mx-auto size-8 text-accent" aria-hidden="true" />
               <h2 className="mt-4 font-display text-3xl font-bold sm:text-5xl">
-                Comece agora com <span className="gradient-text">teste grátis</span>
+                Teste o player por <span className="gradient-text">4 horas grátis</span>
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                Experimente o Big Player sem custo e confirme por você mesmo a imagem em 4K que não trava.
+                Peça o acesso temporário no WhatsApp e valide zapping, EPG e reprodução 4K no seu aparelho antes de assinar.
               </p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <WhatsAppButton keyword="Teste Grátis Big Player" label="Quero Testar Grátis" variant="whatsapp" size="lg" />
@@ -195,7 +195,7 @@ function Index() {
         <div className="container-page">
           <SectionHeading
             eyebrow="Perguntas frequentes"
-            title="Tudo o que você precisa saber sobre Big Player"
+            title="Perguntas sobre o reprodutor Big Player"
           />
           <div className="mt-14">
             <FaqAccordion items={HOME_FAQ} />
